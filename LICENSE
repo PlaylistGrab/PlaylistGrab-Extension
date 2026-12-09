@@ -1,0 +1,42 @@
+PlaylistGrab Extension — End User Licence Agreement
+
+Copyright (c) 2026 PlaylistGrab. All rights reserved.
+
+1. LICENCE GRANT
+   PlaylistGrab grants you a personal, non-exclusive, non-transferable,
+   royalty-free licence to install and use the PlaylistGrab browser extension
+   on any number of devices you own or control.
+
+2. RESTRICTIONS
+   Except where a bundled third-party component grants you broader rights (see
+   section 4), and except to the extent that applicable law expressly permits it
+   notwithstanding this restriction, you may not:
+     a. sell, rent, sublicense or redistribute PlaylistGrab as your own product;
+     b. publish a modified copy of PlaylistGrab, or use the PlaylistGrab name or
+        logo for another product;
+     c. remove or alter any copyright, trademark or attribution notice.
+
+   You may share the unmodified official release with others free of charge.
+
+3. INTENDED USE
+   PlaylistGrab is provided for personal use — for example, your own uploads,
+   Creative Commons and public-domain material, and offline access to media you
+   are licensed to keep. PlaylistGrab does not bypass DRM or other copy
+   protection. Downloading copyrighted content may breach the terms of service
+   of the site concerned and copyright law in your country. You are responsible
+   for how you use this software.
+
+4. THIRD-PARTY COMPONENTS
+   PlaylistGrab bundles third-party software, including FFmpeg compiled to
+   WebAssembly (ffmpeg.wasm, GPL). Those components are licensed to you under
+   their own terms, which take precedence over this agreement in respect of
+   those components. Nothing in this agreement limits any right you have under
+   those licences. See THIRD-PARTY-NOTICES.md.
+
+5. NO WARRANTY
+   PlaylistGrab is provided "as is", without warranty of any kind, express or
+   implied. In no event shall PlaylistGrab be liable for any claim, damages or
+   other liability arising from the use of the software.
+
+6. CONTACT
+   support@playlistgrab.com · https://playlistgrab.com/
